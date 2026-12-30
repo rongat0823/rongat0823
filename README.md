@@ -10,10 +10,11 @@ I have built and evaluated machine learning models, particularly exploring the t
 
 **P2PR — Efficient Multimodal Inference**
 
-My master's research project exploring dynamic inference, sample-wise routing, and prediction refinement.
+My master's thesis: a two-stage inference framework that decides, sample by sample, whether extra computation is needed.
 
 [View Project](https://github.com/rongat0823/P2PR)
 
 ### Contact
 
 - Email: r0965433722@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/rong-teng)
